@@ -1,0 +1,4 @@
+* text=auto eol=lf
+ru/** text eol=lf whitespace=-blank-at-eol,-blank-at-eof
+# CP1251. Для игры важны исходные байты, отступы и тип перевода строки.
+mods/mr_ru/** -text -diff -merge !eol

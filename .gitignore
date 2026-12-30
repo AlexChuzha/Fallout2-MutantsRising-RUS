@@ -1,0 +1,27 @@
+# Локальные входные данные и результаты проверок
+/MutantsRising/
+/Fallout 2/
+/local/
+/build/
+/reports/
+/ru/memory/
+/mods/*
+!/mods/mr_ru/
+*.zip
+*.7z
+*.rar
+*.dat
+*.exe
+*.dll
+*.sav
+*.bak
+
+# Инструменты разработчика
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

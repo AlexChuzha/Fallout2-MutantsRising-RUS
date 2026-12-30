@@ -1,0 +1,54 @@
+#########################################################################################
+# This is the dialogue file for Manny Sullavich, the youngest Sullavich (LVC32).	#
+# This .txt is written for Fallout 2 total conversion mod, Mutants Rising by skye sken	#
+#########################################################################################
+
+### SPECIFIC SCRIPTING ###
+
+# Only opens dialogue only if Player's karma is -50 or is Vilified in Las Vegas, otherwise uses floats
+# Appearance: Full Leather Jacket Long Hair
+# He has many APs (12) and uses a Sawed-off Shotgun
+
+
+### NPC DESCRIPTIONS & QUEST MESSAGES ###
+
+{100}{}{Вы видите парня с улыбкой до ушей.}
+{101}{}{Вы видите Мэнни Эстраде.}
+{102}{}{С вытянутой физиономии этого шакаленка почему-то никак не сходит ухмылка.}
+
+
+### FLOATS ###
+
+# talk to floats if Manny won't talk to Dude or after dialogue
+{150}{}{Пф-ф-ф.}
+{151}{}{Поговори с моим братом.}
+{152}{}{А?}
+{153}{}{Некогда мне.}
+{154}{}{Проваливай.}
+
+
+### DIALOGUE ###
+
+#node001 --> Introduction (Only does this dialogue once)
+{200}{}{Ты сюда боксировать?}
+{201}{}{Ага. Где записывают?} #node003
+{202}{}{Да. Ты боксерская груша?} #node003
+{203}{}{Нет, я по части ставок.} #node002
+{204}{}{Я уже ухожу.} #end
+
+#node002
+{210}{}{Жаль. Зря время теряешь. Здесь ставок нет, все бои договорные.}
+{211}{}{Да ну?}
+
+#node003
+{220}{}{Ха! Ни хрена тебе не светит. Алан новых бойцов не берет.}
+{221}{}{Вот облом.} #node004
+
+#node004
+{230}{}{А вот если хочется настоящей заварушки... Знаю я одно местечко.}
+{231}{}{Какое?} #node005
+{232}{}{Мне это неинтересно.} #end
+
+#node005 -> Allow player to access the illegal fight ring
+{240}{}{Иди на старый вокзал в промзоне. Скажи Джимми пароль "Мидас". Хочешь ставить, захвати деньжат. Хочешь драться, собери волю в кулак. Всю, какая есть.}
+{241}{}{Хм, спасибо.} #end

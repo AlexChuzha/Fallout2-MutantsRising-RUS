@@ -1,0 +1,30 @@
+{
+  "mr_kh4": {
+    "sha256": "7bc5b888a53b82eccdba5444056d3408a0a6a891cc7242c8a65edda223bcf1f0",
+    "lines": [
+      "The Khans held back on raiding and instead demanded tribute from those within their area of influence,",
+      "eventually forming a new kind of brutal society. After a time their region was consumed by the advance of the Vermilion League from the east."
+    ]
+  },
+  "mr_kh5": {
+    "sha256": "f80e2040c1be5c368acf8ec4b0eee950935cf06aca9928efc19583453944ec62",
+    "lines": [
+      "The Khans, with their new blood from Vault 22, held back on raiding and instead demanded tribute from those within their area of influence,",
+      "eventually forming a new kind of brutal society. After a time their region was consumed by the advance of the Vermilion League from the east."
+    ]
+  },
+  "mr_kh6": {
+    "sha256": "135973049e6b937c28b109248e1e63bd86c779b4c7b0b147520a2b15b610ca8f",
+    "lines": [
+      "The caverns of the Khans were assaulted by the mutant army,",
+      "and despite their courage in the defense of their home, the warrior tribe is no more."
+    ]
+  },
+  "mr_kh7": {
+    "sha256": "d869fb514fb7486172087d442565126717164b1d2ce3b2fbd8e1396120a31fc7",
+    "lines": [
+      "The caverns of the Khans were assaulted from the inside by the Ghoul Queen's trogs,",
+      "and despite their courage in the defense of their home, the warrior tribe is no more."
+    ]
+  }
+}
